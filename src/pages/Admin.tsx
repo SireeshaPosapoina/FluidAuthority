@@ -26,7 +26,7 @@ export const Admin = () => {
 
   const startSimulator = async () => {
     if (isSimulating) {
-      clearInterval(simIntervalRef.current);
+      if (simIntervalRef.current) clearInterval(simIntervalRef.current);
       setIsSimulating(false);
       logSystem("SYSTEM ALERTS: Master telemetry synthesizer offline.");
       return;
