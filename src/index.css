@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground tracking-tight;
+  }
+}
+
+@layer components {
+  /* ShadCN UI generic mimicking utility classes */
+  .card {
+    @apply bg-white border border-border shadow-sm rounded-xl overflow-hidden;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-50 disabled:pointer-events-none ring-offset-background;
+  }
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary/90 shadow-sm h-10 py-2 px-4;
+  }
+  .btn-outline {
+    @apply border border-border hover:bg-background h-10 py-2 px-4;
+  }
+  .input-field {
+    @apply flex h-10 w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm placeholder:text-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
